@@ -1,24 +1,32 @@
 Welcome to the YumeRoomBookService wiki!
 
 1.実行環境について
+
 　.NetFramework4.7.2が必須です。
 
+
 2.YumeRoomService(WCFサービス)について
+
 　YumeRoomServiceBINフォルダを任意の場所においてください。
 
+
 3.TestClientについて
+
 　TestClientBinは、ビルド済のPGです。
+
 　TestClientSourceはソースPGです。
 
+
 4.動かす際には、下記に注意してください。
+
 　* TestClientの設定
-　　　maxBufferPoolSize="2147483647"
-　　　maxBufferSize="2147483647" 
-　　　maxReceivedMessageSize="2147483647"
-　　　readerQuotas maxDepth="32"
-　　　maxStringContentLength="2147483647"
-　　　maxArrayLength="2147483647"
+
+　　　maxBufferPoolSize="2147483647"　maxBufferSize="2147483647" 　maxReceivedMessageSize="2147483647"
+
+　　　readerQuotas maxDepth="32"　maxStringContentLength="2147483647"　maxArrayLength="2147483647"
+
 　　　maxBytesPerRead="2147483647"
+
 　　　は、最大値としてください。
 
   * endpoint addressについて、以下の記述の「localhost」部分をサーバのアドレスとしてください。
