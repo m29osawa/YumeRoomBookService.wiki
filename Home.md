@@ -29,5 +29,7 @@ Welcome to the YumeRoomBookService wiki!
 <p>
 <P>
    YumeRoomBookServiceBINフォルダの「GetData.XML」と「GetStay.XML」はテスト用のデータです。<BR>
-
+<p>
+<P>
+　　YumeRoomBookServiceの停止は、Ctrl + C です。
 　
