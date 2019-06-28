@@ -11,7 +11,7 @@ Welcome to the YumeRoomBookService wiki!
 　TestClientSourceはソースPGです。<BR>
 <P>
 4.動かす際には、下記に注意してください。<BR>
-　* TestClientの設定<BR>
+　* TestClient.exe.configの設定<BR>
 　　　maxBufferPoolSize="2147483647"<BR>
 　　　maxBufferSize="2147483647"<BR>
 　　　maxReceivedMessageSize="2147483647"<BR>
@@ -21,7 +21,8 @@ Welcome to the YumeRoomBookService wiki!
 　　　maxBytesPerRead="2147483647"<BR>
 　　　は、最大値としてください。<BR>
 <P>
-　　　endpoint addressについて、以下の記述の「localhost」部分をサーバのアドレスとしてください。<BR>
+　　　endpoint addressについて、以下の記述の「localhost」部分を<BR>
+　　　YumeRoomServiceBINフォルダを置いたPCのアドレスとしてください。<BR>
 　　 "http://localhost:8585/YoyakuService"</P>
   * YumeRoomBookServiceの設定<BR>
 　  YumeRoomBookService.exeを管理者として実行（右クリックで管理者として実行）してください。 <BR>
@@ -31,5 +32,5 @@ Welcome to the YumeRoomBookService wiki!
    YumeRoomBookServiceBINフォルダの「GetData.XML」と「GetStay.XML」はテスト用のデータです。<BR>
 <p>
 <P>
-　　YumeRoomBookServiceの停止は、Ctrl + C です。
+YumeRoomBookServiceの停止は、Ctrl + C です。
 　
