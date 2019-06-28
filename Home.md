@@ -1,7 +1,8 @@
 Welcome to the YumeRoomBookService wiki!
 
 1.実行環境について<BR>
-　.NetFramework4.7.2が必須です。
+　.NetFramework4.7.2が必須です。<BR>
+　動作確認済環境はWin7Pro(32bit) および Win10 Pro(64bit)です。<BR>
 <p>
 2.YumeRoomService(WCFサービス)について<BR>
 　YumeRoomServiceBINフォルダを任意の場所においてください。
